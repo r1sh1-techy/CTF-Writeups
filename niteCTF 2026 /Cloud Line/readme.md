@@ -1,4 +1,4 @@
-# Cloud Line
+# Cloud Atlas
 [Heres the link to the Challenge](https://osint.nitectf.com/cloud-atlas)
 
 
