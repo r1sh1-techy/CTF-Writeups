@@ -35,4 +35,4 @@ After going through multiple blogs about Ooni boards on Medium,Tumblr and Blogge
 ![flag](https://github.com/r1sh1-techy/CTF-Writeups/blob/0f1aaa398d53248a615c3d00c80ccd5e1f75cff3/idktheCTF/flag.jpg)
 
 ## Flag
-`idktheCTF{march_6}`
+`idk{march_6}`
